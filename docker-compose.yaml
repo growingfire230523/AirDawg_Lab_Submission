@@ -1,0 +1,7 @@
+services:
+  tester:
+    build: .
+    volumes:
+      - .:/app        # <-- this makes the container’s /app match your host folder
+    working_dir: /app
+    command: ["pytest", "-q", "tests"]
